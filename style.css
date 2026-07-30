@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main-container{
+    width: 100%;
+    height: 100vh;
+   box-sizing: border-box;
+   background-image: url("water.jpeg");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+}
+.navlist{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    margin: 2rem 3rem ;
+}
+.heading h1{
+    font-size: 3rem;
+    color: rgb(241, 119, 19);
+    
+}
+.menu{
+    display: flex;
+    align-items: center;
+   
+    margin-left: 4rem;
+   
+ 
+}
+.menu ul{
+    display: flex;
+    
+    gap: 3rem;
+
+
+}
+.menu ul li{
+    list-style: none;
+   
+
+
+}
+.menu ul li a{
+    text-decoration: none;
+    font-size: 2rem;
+    color: white;
+    transition: .5s ease-in;
+}  
+.menu ul li a:hover{
+   
+    color:rgb(241, 119, 19) ;
+}  
+   
+
+
+
+.search-bar{
+    display:flex ;
+    align-items: center;
+    margin-left:3rem ;
+}
+.srch{
+    padding: .5rem 1rem;
+    font-size: 1rem;
+    background-color: transparent;
+    outline: none;
+    border:  .1rem solid rgb(241, 119, 19);
+}
+.btn{
+    padding: .5rem .5rem;
+    font-size: 1rem;
+    background-color: rgb(241, 119, 19);
+    border: .1rem solid rgb(241, 119, 19);
+    cursor: pointer;
+}
+.left-container{
+    width: 50%;
+    height: 60vh;
+    margin-left: 3rem;
+}
+.left-heading .first{
+    margin-top: 7rem;
+    font-size: 3.5rem;
+   
+    color: white;
+}
+.left-heading .second{
+    
+    font-size: 4rem;
+   
+    color:rgb(241, 119, 19) ;
+}
+.left-heading .third{
+    
+    font-size: 3.5rem;
+   
+    color:white ;
+}
+.paragraph{
+    color: white;
+    font-size: 1.5rem;
+    
+}
+.button{
+    margin-top: 2rem;
+}
+.button .btn{
+    padding: .5rem 2.5rem;
+    border-radius: .5rem;
+    font-size: 1.5rem;
+    transition: .6s ease-in;
+    
+}
+.button .btn:hover{
+   background-color: transparent;
+   color: white;
+    
+}
+.right-container{
+    background:black;
+    width: 300px;
+    height: 65vh;
+    margin-top: 6vw;
+    margin-left: 19vw;
+    border-radius: 1rem;
+}
+.wraper{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.Loginhere{
+    padding: .5rem 3rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(241, 119, 19);
+    border-radius: .5rem;
+    outline: none;
+    margin-top: 1rem;
+
+}
+
+    
+.email{
+
+    background: transparent;
+    color: white;
+    font-size: 1rem;
+    margin-top: 2.5rem;
+    outline: none;
+    
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: .1rem solid rgb(241, 119, 19);
+    font-weight: bold;
+}
+.password{
+    background: transparent;
+    color: white;
+    font-size: 1rem;
+    margin-top: 2.5rem;
+    outline: none;
+    
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: .1rem solid rgb(241, 119, 19);
+    font-weight: bold;
+  
+}
+.details{
+    margin-left: 2.2rem;
+    
+}
+
+
+.btn2 button{
+    padding: .5rem 4.5rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    background: rgb(241, 119, 19);
+    color: white;
+    border-radius: .5rem;
+    cursor: pointer;
+    outline: none;
+    border: .5rem solid  rgb(241, 119, 19);
+    margin-top: 2rem;
+  
+    
+    
+}
+h1{
+    color: white;
+    font-size: 1.2rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
+h2{
+    color: white;
+    font-size: 1.2rem;
+    margin-left: 2.5rem;
+   
+}
+
+h2 span{
+    color:rgb(241, 119, 19) ;
+    cursor: pointer;
+    
+   
+}
